@@ -229,9 +229,15 @@
 
 <div class="toast" id="toast"></div>
 
-<script src="wishlist.js"></script>
 <script>
-(() => {
+// wishlist.js ładowany zawsze świeżo (GitHub Pages cache'uje pliki 10 min)
+const s = document.createElement("script");
+s.src = "wishlist.js?v=" + Date.now();
+s.onload = () => renderWishlist();
+document.head.appendChild(s);
+</script>
+<script>
+function renderWishlist() {
   const D = window.WISHLIST;
   const $ = (s, el = document) => el.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -362,7 +368,7 @@
 
   // Deep link
   if (location.hash.length > 1) openItem(decodeURIComponent(location.hash.slice(1)), { flash: true });
-})();
+}
 </script>
 </body>
 </html>
