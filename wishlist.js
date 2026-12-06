@@ -393,6 +393,31 @@ window.WISHLIST = {
 
     // ---------------- DOM I BIURKO ----------------
     {
+      id: "kapcie",
+      cat: "dom",
+      emoji: "🥿",
+      title: "Porządne kapcie",
+      teaser: "W kapciach chodzi się codziennie — porządne to super prezent.",
+      price: "ok. 75–220 zł",
+      why: "Jakieś porządne kapcie to też super prezent — w końcu nosi się je codziennie, kilka godzin dziennie.",
+      what:
+        "Domowe obuwie, ale porządne: ze skóry (zamszowej albo licowej) lub z wełny, z dobrą podeszwą, które trzyma stopę i nie ślizga się po podłodze. Zamiast starych klapek basenowych.",
+      tips: [
+        "Rozmiar: <b>42</b>.",
+        "Skóra zamszowa / licowa albo wełna; wkładka z wełny jest bardzo ciepła.",
+        "Spokojne kolory: ciemny brąz, granat, beż — albo krata.",
+        "Ma trzymać się stopy i mieć podeszwę, która nie ślizga się po podłodze.",
+      ],
+      links: [
+        { label: "Panszew — kapcie skórzane z wełną (Alpinline, nubuk)", url: "https://panszew.pl/kapcie/562-4481-cieple-kapcie-meskie-skorzane-alpinline-taupe-nubuk-z-welna-naturalna.html", note: "ok. 80 zł · polska marka · wybierz rozmiar 42" },
+        { label: "Panszew — kapcie skórzane, najwyższa jakość", url: "https://panszew.pl/kapcie/121-703-kapcie-meskie-skorzane-najwyzsza-jakosc-panszew.html", note: "ok. 75 zł · wybierz rozmiar 42" },
+        { label: "Vanuba — kapcie skórzane Awassi, brąz", url: "https://vanuba.com/produkt/kapcie-skorzane-meskie-awassi-braz/1732", note: "ok. 190–215 zł · zamsz z wełną" },
+        { label: "Vanuba — kapcie Newcastle, oliwkowa krata", url: "https://vanuba.com/produkt/kapcie-skorzane-meskie-newcastle-oliwka-krata/1822" },
+        { label: "Woolville — kapcie z owczej wełny, czarne", url: "https://www.woolville.pl/kapcie-z-owczej-welny-czarny_z12353/", note: "ok. 130 zł" },
+        { label: "Bexley — zamszowe, granatowe, z wełną", url: "https://www.bexley.com/slippers-wool-lining-navy-suede-01514016.html", note: "ok. 79 €" },
+      ],
+    },
+    {
       id: "podkladka",
       cat: "dom",
       emoji: "🖱️",
