@@ -143,8 +143,21 @@
     background: var(--gold-soft); color: var(--gold); padding: 2px 8px; border-radius: 999px;
   }
   .badge.vinted { background: var(--accent-soft); color: var(--accent); }
+  .vinted-toggle {
+    font: inherit; font-size: 13px; cursor: pointer; border-radius: 999px; padding: 4px 12px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid transparent;
+    font-weight: 600; transition: border-color .2s;
+  }
+  .vinted-toggle:hover { border-color: var(--accent); }
+  .vinted-toggle .arr { display: inline-block; transition: transform .3s; }
+  .vinted-toggle[aria-expanded="true"] .arr { transform: rotate(180deg); }
+  .vinted-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s ease; }
+  .vinted-panel.open { grid-template-rows: 1fr; }
+  .vinted-panel > div { overflow: hidden; }
+  .vinted-panel .vinted-box { opacity: 0; transform: translateY(-6px); transition: opacity .3s, transform .3s; }
+  .vinted-panel.open .vinted-box { opacity: 1; transform: none; }
   .vinted-box {
-    max-width: 620px; margin: 22px auto 0; text-align: left;
+    max-width: 620px; margin: 14px auto 4px; text-align: left;
     background: var(--card); border: 1px solid var(--line); border-radius: 16px;
     padding: 18px 20px; box-shadow: var(--shadow); position: relative; overflow: hidden;
   }
@@ -225,7 +238,7 @@
   <h1>Lista życzeń <em id="owner">Kuby</em></h1>
   <p class="intro" id="intro"></p>
   <div class="sizes" id="sizes"></div>
-  <div id="vintedBox"></div>
+  <div class="vinted-panel" id="vintedPanel"><div id="vintedBox"></div></div>
 </header>
 
 <nav class="toolbar" id="toolbar">
@@ -266,6 +279,15 @@ function renderWishlist() {
 
   // Vinted box
   const V = D.vintedBox;
+  if (V) {
+    $("#sizes").insertAdjacentHTML("beforeend",
+      `<button class="vinted-toggle" id="vintedToggle" aria-expanded="false" aria-controls="vintedPanel">♻️ Vinted? Jak najbardziej <span class="arr">▾</span></button>`);
+    $("#vintedToggle").addEventListener("click", e => {
+      const open = !$("#vintedPanel").classList.contains("open");
+      $("#vintedPanel").classList.toggle("open", open);
+      e.currentTarget.setAttribute("aria-expanded", open);
+    });
+  }
   if (V) $("#vintedBox").innerHTML = `<div class="vinted-box">
     <h3>${V.title}</h3><p>${V.text}</p>
     ${V.best ? `<p class="best"><b>Szczególnie:</b> ${V.best}.</p>` : ""}

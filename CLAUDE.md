@@ -21,7 +21,7 @@ Link wysyłany rodzinie/znajomym. Komunikacja z użytkownikiem i treść strony:
 6. `favorite: true` = odznaka „★ zawsze trafiony”.
 
 ## Rozmiary Kuby
-- Buty / prawidła: 42 · Skarpety: 41–43
+- Buty / prawidła: 42 · Skarpety: 41–43 · Kaszkiet/czapka: 57 · Sweter: ? (nie podał)
 
 ## Podgląd i publikacja
 - Podgląd: otwórz `index.html` w przeglądarce (działa z dysku, bez serwera).

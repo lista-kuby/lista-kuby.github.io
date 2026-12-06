@@ -34,6 +34,7 @@ window.WISHLIST = {
   sizes: [
     { label: "Buty", value: "42" },
     { label: "Skarpety", value: "41–43" },
+    { label: "Kaszkiet / czapka", value: "57" },
   ],
 
   CATEGORIES: [
@@ -240,7 +241,7 @@ window.WISHLIST = {
       why: "Wełniany kaszkiet — świetna rzecz, też do znalezienia na Vinted.",
       what:
         "Kaszkiet (ang. <i>flat cap</i> albo <i>newsboy</i>) to płaska czapka z małym daszkiem. Najładniejsze są z tweedu albo innej grubej wełny.",
-      tips: ["Skład: <b>wełna / tweed</b> (np. Harris Tweed)."],
+      tips: ["Rozmiar: <b>57</b> (obwód głowy w cm).", "Skład: <b>wełna / tweed</b> (np. Harris Tweed)."],
       links: [
         { label: "Kaszkiet.pl — newsboy, brązowa jodełka, Harris Tweed", url: "https://sklep.kaszkiet.pl/newsboy-96/newsboy-w-brazowa-jodelke-br-100-harris-tweed-522", note: "ok. 189 zł" },
         { label: "Reserved — wełniany kaszkiet", url: "https://www.reserved.com/pl/pl/welniany-kaszkiet-105fe-90m", note: "ok. 100 zł" },
