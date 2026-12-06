@@ -32,6 +32,7 @@ window.WISHLIST = {
   },
 
   sizes: [
+    { label: "Swetry / kamizelki", value: "M (S–L też OK)" },
     { label: "Buty", value: "42" },
     { label: "Skarpety", value: "41–43" },
     { label: "Kaszkiet / czapka", value: "57" },
@@ -60,6 +61,7 @@ window.WISHLIST = {
       what:
         "Klasyczne dzianiny z naturalnej wełny: sweter z okrągłym dekoltem albo w serek, rozpinany kardigan, golf. Do koszuli, pod marynarkę albo po prostu na co dzień.",
       tips: [
+        "Rozmiar: zazwyczaj <b>M</b>, ale S i L też często pasują — mam swetry od S do L, więc nie trzeba się tego ściśle trzymać.",
         "Skład: <b>wełna</b> (merino, lambswool, shetland), kaszmir albo ich mieszanki. Unikaj akrylu.",
       ],
       links: [
@@ -78,6 +80,7 @@ window.WISHLIST = {
       what:
         "Dziergana kamizelka (sweter bez rękawów, ang. <i>sweater vest</i>) zakładana na koszulę. Dodaje warstwę i ciepła, a wygląda klasycznie.",
       tips: [
+        "Rozmiar: zazwyczaj <b>M</b>, ale S i L też są OK.",
         "Najlepiej wełniana.",
         "Inne kamizelki też są mile widziane — np. tweedowe.",
       ],
