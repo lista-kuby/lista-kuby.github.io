@@ -1,0 +1,314 @@
+// ============================================================
+//  LISTA ŻYCZEŃ — DANE
+//  Tu edytujesz treść strony. Wygląd jest w index.html.
+//  Każdy prezent to obiekt w tablicy ITEMS. Pola:
+//    id        – unikalny, krótki, bez spacji (służy do linków #id)
+//    cat       – id kategorii z CATEGORIES
+//    emoji     – ikonka na karcie
+//    title     – nazwa
+//    teaser    – jedno zdanie widoczne bez rozwijania
+//    price     – orientacyjnie, np. "ok. 35 zł" (opcjonalne)
+//    favorite  – true = oznaczenie „zawsze trafiony” (opcjonalne)
+//    why       – dlaczego tego chcę (moimi słowami)
+//    what      – co to w ogóle jest (dla osób, które nie wiedzą)
+//    tips      – lista wskazówek: rozmiar, kolor, na co uważać
+//    links     – lista { label, url, note? } – przykładowe produkty
+// ============================================================
+
+window.WISHLIST = {
+  owner: "Kuba",
+  ownerGen: "Kuby", // dopełniacz: „Lista życzeń Kuby”
+  intro:
+    "Nie musisz kupować niczego konkretnego — to raczej mapa pomysłów. Kliknij w kafelek, a dowiesz się, co to jest, dlaczego mi się przyda i gdzie to kupić. Linki to tylko przykłady, wszystko „w tym duchu” będzie super.",
+
+  sizes: [
+    { label: "Buty", value: "42" },
+    { label: "Skarpety", value: "41–43" },
+  ],
+
+  CATEGORIES: [
+    { id: "szafa", name: "Szafa i dodatki", emoji: "🧣" },
+    { id: "yerba", name: "Yerba mate", emoji: "🧉" },
+    { id: "ksiazki", name: "Książki", emoji: "📚" },
+    { id: "sport", name: "Kalistenika", emoji: "🤸" },
+    { id: "dom", name: "Dom i biurko", emoji: "🕯️" },
+  ],
+
+  ITEMS: [
+    // ---------------- SZAFA I DODATKI ----------------
+    {
+      id: "prawidla",
+      cat: "szafa",
+      emoji: "👞",
+      title: "Prawidła cedrowe do butów",
+      teaser: "Tego nigdy za mało — zawsze sprawdzony prezent.",
+      price: "ok. 80–100 zł",
+      favorite: true,
+      why:
+        "Mam tylko jedne prawidła, a par butów więcej. Prawidła to coś, czego nigdy nie ma się za dużo — każda para skórzanych butów powinna mieć swoje.",
+      what:
+        "Drewniane wkładki wkładane do butów po zdjęciu. Trzymają kształt buta, nie pozwalają skórze się marszczyć na zgięciu, a drewno cedrowe wyciąga wilgoć i ładnie pachnie. Dzięki nim buty żyją dużo dłużej.",
+      tips: [
+        "Rozmiar: <b>42</b> (często sprzedawane jako 42/43 albo 41–42 — wybierz przedział z 42).",
+        "Koniecznie <b>cedrowe</b>, nie plastikowe ani bukowe.",
+        "Najlepiej z dzielonym przodem i sprężyną (jak na zdjęciach w sklepach poniżej).",
+      ],
+      links: [
+        { label: "EM Men's Accessories — cedrowe", url: "https://www.akcesoriameskie.pl/pl/p/Prawidla-cedrowe-do-butow-EM-Rozmiar-4647-/14873", note: "ok. 80 zł · w sklepie zmień rozmiar na 42" },
+        { label: "Coccine — prawidła cedrowe pełne", url: "https://coccine-shop.eu/pl/wizytowe/562-4899-prawidla-cedrowe-pelne-5902367982744.html", note: "ok. 90 zł" },
+        { label: "Lancerto — drewniane prawidła", url: "https://www.lancerto.com/pl/drewniane-prawidlo-do-butow-npr131222000001.html", note: "ok. 100 zł" },
+        { label: "Oscar Jacobson — cedar shoe tree", url: "https://www.oscarjacobson.com/en-eu/cedar-wood-shoe-tree-93083244-brown-532", note: "ok. 29 €" },
+      ],
+    },
+    {
+      id: "krawat",
+      cat: "szafa",
+      emoji: "👔",
+      title: "Krawat wełniany",
+      teaser: "Krawat jest super — a brakuje mi tych mniej formalnych, na co dzień.",
+      price: "ok. 130–200 zł",
+      favorite: true,
+      why:
+        "Krawaty jedwabne, takie „garniturowe”, już mam. Brakuje mi krawatów wełnianych — dziennych, mniej formalnych, do marynarki, swetra czy koszuli flanelowej.",
+      what:
+        "Krawat z wełny (albo z dzianiny — tzw. knit tie, z płaskim końcem) wygląda swobodniej i cieplej niż jedwabny. Ma matową fakturę, świetnie pasuje do tweedu, flaneli i jesienno-zimowych zestawów.",
+      tips: [
+        "Szukaj w składzie: <b>wełna, kaszmir, tweed</b> albo dzianina (knit).",
+        "Ciepłe, ziemiste kolory sprawdzają się najlepiej: butelkowa zieleń, brąz, bordo, granat.",
+        "Raczej jednolity albo z subtelnym wzorem niż krzykliwy.",
+      ],
+      links: [
+        { label: "Republic of Ties — krawat knit bordowy (100% wełna)", url: "https://republicofties.com/pl/p/Krawat-knit-jednolity-bordowy-2/170", note: "ok. 139 zł" },
+        { label: "Republic of Ties — cały sklep", url: "https://republicofties.com/pl/", note: "polska marka, dużo krawatów wełnianych" },
+      ],
+    },
+    {
+      id: "szalik",
+      cat: "szafa",
+      emoji: "🧣",
+      title: "Szalik wełniany",
+      teaser: "Zawsze fajny — mam tylko jeden, a drugi kolor zawsze się przyda.",
+      price: "ok. 120–250 zł",
+      why:
+        "Mam w tej chwili tylko jeden szalik. Drugi, w innym kolorze, pozwoli dopasować go do innego płaszcza czy kurtki i zestawu.",
+      what:
+        "Klasyczny, ciepły szalik z naturalnej wełny — merino, wełna jagnięca albo z domieszką kaszmiru. Taki, który nie gryzie, nie elektryzuje się i wytrzyma lata.",
+      tips: [
+        "Skład: <b>100% wełna</b> (merino / jagnięca) albo wełna z kaszmirem. Bez akrylu i poliestru.",
+        "Gładki albo w spokojną kratę/jodełkę.",
+      ],
+      links: [
+        { label: "Medicine — szalik z wełny merino, brązowy", url: "https://wearmedicine.com/p/szalik-meski-z-welny-merino-brazowy-rw26-sam702-1057243", note: "ok. 150 zł" },
+        { label: "My Basic — ciemnoszary, wełna merino", url: "https://mybasic.pl/p/ciemnoszary-szalik-z-welny-merino-do451s9", note: "ok. 150 zł" },
+        { label: "Ander — szal Coco, merino, karmelowy", url: "https://ander.pl/products/szal-meski-coco-100-welny-merino-karmelowy" },
+        { label: "AGBO — granatowy, merino", url: "https://www.agbo.com.pl/pl/products/szalik-zimowy-meski-granatowy-100-welniana-merino-brayan-12994.html", note: "ok. 142 zł" },
+        { label: "Tartan i Wełna — wełna jagnięca, krata Highland Olive", url: "https://tartaniwelna.pl/products/szalik-z-welny-jagniecej-w-kratke-highland-olive", note: "ok. 199 zł" },
+        { label: "Tartan i Wełna — beżowo-granatowa krata, merino", url: "https://tartaniwelna.pl/products/bezowo-granatowy-szalik-z-welny-merino-w-kratke" },
+      ],
+    },
+    {
+      id: "skarpety",
+      cat: "szafa",
+      emoji: "🧦",
+      title: "Wełniane skarpety",
+      teaser: "Nawet zwykłe skarpety mogą być świetnym prezentem — jeśli są z wełny.",
+      price: "ok. 35 zł / para",
+      why:
+        "Wełniane skarpety to coś świetnego — ciepłe, nie śmierdzą, dobrze się noszą do butów skórzanych. Chcę po prostu normalne, codzienne skarpety, tylko z wełny.",
+      what:
+        "Zwykłe skarpety do butów, ale z wełny merino zamiast bawełny/poliestru. Merino reguluje temperaturę i odprowadza wilgoć.",
+      tips: [
+        "Kolor: <b>jednolite czarne albo ciemnobrązowe</b>.",
+        "<b>Nie grube</b> — takie normalne, do butów, nie trekkingowe ani „do spania”.",
+        "Rozmiar: <b>41–43</b>.",
+        "Skład: jak najwięcej wełny (merino), trochę poliamidu/elastanu jest OK.",
+      ],
+      links: [
+        { label: "Steven — bezuciskowe z wełny merino", url: "https://steven.pl/pl/mezczyzna-skarpety-jednokolorowe/7946-14226-meskie-skarpety-bezuciskowe-z-welny-merino.html", note: "ok. 34 zł · jest brązowy" },
+        { label: "Ander — skarpetki z wełną merino, zestaw 3 par", url: "https://ander.pl/products/skarpetki-z-welna-merino-calze-zestaw-3-par" },
+        { label: "My Basic — skarpetki z wełny merino", url: "https://mybasic.pl/p/ciemnoniebieskie-skarpetki-z-welny-merino-unisex-do539m6", note: "sprawdź czarne / brązowe w tym samym modelu" },
+      ],
+    },
+    {
+      id: "opaska",
+      cat: "szafa",
+      emoji: "🎩",
+      title: "Opaska na rękaw",
+      teaser: "Mały, klasyczny gadżet — trzyma rękawy koszuli na właściwej długości.",
+      price: "ok. 50–80 zł",
+      why: "Chciałbym mieć taką opaskę — praktyczna i ma fajny, staroświecki klimat.",
+      what:
+        "Elastyczna opaska (ang. <i>sleeve garter</i>) zakładana na ramię, nad łokciem. Podciąga i trzyma rękaw koszuli, żeby mankiet był na idealnej długości albo żeby nie przeszkadzał przy pracy.",
+      tips: ["Kolor dowolny — ważne, żeby to była opaska na rękaw (na tej samej stronie są też szelki, to co innego)."],
+      links: [
+        { label: "EM Men's Accessories — opaski na rękaw i szelki", url: "https://www.akcesoriameskie.pl/pl/c/Szelki/68", note: "cała kategoria — wybierz opaskę w dowolnym kolorze" },
+        { label: "Przykład — opaska granatowa w bordowo-białe paski", url: "https://www.akcesoriameskie.pl/pl/p/Opaska-na-rekaw-granatowa-w-bordowo-biale-paski-EM/22367", note: "niekoniecznie ten kolor" },
+      ],
+    },
+
+    // ---------------- YERBA MATE ----------------
+    {
+      id: "matero-palo-santo",
+      cat: "yerba",
+      emoji: "🪵",
+      title: "Matero z palo santo (120 ml)",
+      teaser: "Naczynie do yerby z pachnącego drewna palo santo.",
+      favorite: true,
+      why: "Mam ochotę na matero z palo santo — w małej pojemności, ok. 120 ml.",
+      what:
+        "Matero (albo „mate”) to naczynie, w którym parzy się yerbę i z którego pije się ją przez bombillę. Palo santo („święte drewno”) to aromatyczne drewno z Ameryki Południowej — matero z niego lekko pachnie i nadaje naparowi delikatny, żywiczny posmak.",
+      tips: [
+        "Pojemność: <b>ok. 120 ml</b>.",
+        "Najlepiej szukać w sklepach z akcesoriami do yerby (np. Don Sorbero).",
+      ],
+      links: [
+        { label: "Don Sorbero — szukaj „palo santo”", url: "https://donsorbero.com/?s=palo+santo&post_type=product" },
+      ],
+    },
+    {
+      id: "matero-tykwa",
+      cat: "yerba",
+      emoji: "🧉",
+      title: "Matero z tykwy — jak najmniejsze",
+      teaser: "Tradycyjne naczynie z wysuszonej tykwy. Im mniejsze, tym lepiej.",
+      why: "Chcę klasyczne matero z tykwy — i to możliwie małe.",
+      what:
+        "Najbardziej tradycyjne matero: wysuszona, wydrążona tykwa (calabaza), często obszyta skórą lub z metalowym okuciem. Tak pije się yerbę w Argentynie, Urugwaju i Paragwaju.",
+      tips: [
+        "Szukaj <b>najmniejszej pojemności</b>, jaką znajdziesz.",
+        "Tykwa wymaga „zakurowania” (przygotowania) przed pierwszym użyciem — to normalne.",
+      ],
+      links: [
+        { label: "Don Sorbero — szukaj „tykwa”", url: "https://donsorbero.com/?s=tykwa&post_type=product" },
+      ],
+    },
+    {
+      id: "termos-terere",
+      cat: "yerba",
+      emoji: "🧊",
+      title: "Termos 2,5 L do tereré",
+      teaser: "Duży termos do zimnej yerby — na lato i na wyjazdy.",
+      why: "Do zimnych napojów, czyli tereré — yerby parzonej zimną wodą albo sokiem.",
+      what:
+        "Tereré to paragwajski sposób picia yerby na zimno. Potrzebny jest do tego duży termos, który trzyma lód i zimną wodę przez cały dzień.",
+      tips: ["Np. Termolar 2,5 L w kolorze <b>Dark Red</b>."],
+      links: [
+        { label: "Don Sorbero — Termolar 2,5 L Dark Red", url: "https://donsorbero.com/sklep/akcesoria-do-yerba-mate/termosy/termos-do-terere-termolar-25l-dark-red" },
+      ],
+    },
+    {
+      id: "termos-1l",
+      cat: "yerba",
+      emoji: "♨️",
+      title: "Termos do yerby 1 L",
+      teaser: "Termos z dzióbkiem do precyzyjnego zalewania yerby.",
+      why: "Termos 1 L do zwykłej, ciepłej yerby — żeby zabrać ją ze sobą.",
+      what:
+        "Termos do yerby ma specjalny dzióbek, który pozwala nalewać wodę cienkim strumieniem, dokładnie w jedno miejsce w matero.",
+      tips: ["Np. Rockland 1 L."],
+      links: [
+        { label: "Don Sorbero — Termos Rockland 1 L", url: "https://donsorbero.com/sklep/akcesoria-do-yerba-mate/termosy/termos-rockland-1l" },
+      ],
+    },
+    {
+      id: "yerba",
+      cat: "yerba",
+      emoji: "🌿",
+      title: "Yerba mate",
+      teaser: "Paczka yerby — od producenta z Ameryki Południowej.",
+      why: "Yerba zawsze się przyda. Ważne: od producenta z Ameryki Południowej, a nie przepakowywana w Polsce.",
+      what:
+        "Suszone liście ostrokrzewu paragwajskiego. Wiele „polskich” marek kupuje susz hurtowo i przepakowuje go tutaj — wolę oryginalną yerbę zapakowaną u producenta w Argentynie, Paragwaju, Urugwaju lub Brazylii.",
+      tips: [
+        "Na opakowaniu sprawdź kraj produkcji i pakowania.",
+        "Przykładowe marki z Ameryki Płd.: Rosamonte, Taragüi, Playadito, Kraus (Argentyna), Pajarito, Selecta (Paragwaj), Canarias (Urugwaj).",
+      ],
+      links: [
+        { label: "Don Sorbero — yerba mate", url: "https://donsorbero.com/?s=yerba+mate&post_type=product" },
+      ],
+    },
+    {
+      id: "bombilla",
+      cat: "yerba",
+      emoji: "🥢",
+      title: "Fajna bombilla",
+      teaser: "Metalowa słomka z sitkiem do picia yerby.",
+      why: "Jakaś fajna, porządna bombilla.",
+      what:
+        "Bombilla to metalowa „słomka” zakończona sitkiem, przez którą pije się yerbę prosto z matero. Dobra bombilla nie przepuszcza fusów i łatwo się czyści.",
+      tips: ["Najlepiej ze stali nierdzewnej albo alpaki (nowe srebro)."],
+      links: [
+        { label: "Don Sorbero — szukaj „bombilla”", url: "https://donsorbero.com/?s=bombilla&post_type=product" },
+      ],
+    },
+
+    // ---------------- KSIĄŻKI ----------------
+    {
+      id: "ksiazki",
+      cat: "ksiazki",
+      emoji: "📖",
+      title: "Książki z mojej listy",
+      teaser: "Zdecydowanie mogą być używane — więcej za mniej :)",
+      favorite: true,
+      why: "Książki to zawsze dobry prezent. Używane są w zupełności OK — wolę więcej książek za mniejsze pieniądze.",
+      what: "Prowadzę listę „chcę przeczytać” na Goodreads — wystarczy wybrać coś z niej.",
+      tips: [
+        "Używane z antykwariatu czy Vinted / OLX / Allegro — jak najbardziej.",
+        "Lista na Goodreads jest na bieżąco aktualizowana.",
+      ],
+      links: [
+        { label: "Moja lista na Goodreads", url: "https://www.goodreads.com/review/list/150720742-kuba?shelf=wishlist" },
+      ],
+    },
+
+    // ---------------- KALISTENIKA ----------------
+    {
+      id: "paraletki",
+      cat: "sport",
+      emoji: "🤸",
+      title: "Paraletki",
+      teaser: "Małe poręcze do ćwiczeń z masą ciała.",
+      why: "Do treningu kalisteniki w domu.",
+      what:
+        "Paraletki (parallettes) to niskie, stabilne poręcze stawiane na podłodze. Służą do pompek, L-sitów, stania na rękach i wielu innych ćwiczeń z masą własnego ciała.",
+      tips: ["Drewniane albo stalowe — ważne, żeby były stabilne i się nie przesuwały."],
+      links: [],
+    },
+    {
+      id: "ringi",
+      cat: "sport",
+      emoji: "⭕",
+      title: "Ringi gimnastyczne",
+      teaser: "Kółka do zawieszenia — do podciągania, dipów i nie tylko.",
+      why: "Do treningu kalisteniki.",
+      what:
+        "Ringi to gimnastyczne kółka zawieszone na regulowanych pasach. Zawiesza się je na drążku albo gałęzi i robi na nich podciągnięcia, dipy, wiosłowanie, muscle-upy.",
+      tips: ["Najlepiej <b>drewniane</b> (lepszy chwyt niż plastikowe), z długimi pasami i klamrami do regulacji."],
+      links: [],
+    },
+
+    // ---------------- DOM I BIURKO ----------------
+    {
+      id: "swiece",
+      cat: "dom",
+      emoji: "🕯️",
+      title: "Świece zapachowe",
+      teaser: "Klimat na wieczór.",
+      why: "Świece zapachowe zawsze się przydadzą.",
+      what: "Zwykłe świece zapachowe do domu.",
+      tips: ["Najlepiej sojowe albo z wosku pszczelego — palą się czyściej."],
+      links: [],
+    },
+    {
+      id: "nawilzacz",
+      cat: "dom",
+      emoji: "💧",
+      title: "Mały nawilżacz powietrza na biurko",
+      teaser: "Żeby zimą przy biurku nie było tak sucho.",
+      why: "Przy biurku zimą powietrze jest bardzo suche — mały nawilżacz by się przydał.",
+      what: "Kompaktowy nawilżacz (zwykle ultradźwiękowy), który stoi na biurku obok komputera.",
+      tips: ["Mały, cichy, najlepiej zasilany z USB."],
+      links: [],
+    },
+  ],
+};
