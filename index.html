@@ -142,6 +142,21 @@
     font-size: 11.5px; font-weight: 600; letter-spacing: .02em;
     background: var(--gold-soft); color: var(--gold); padding: 2px 8px; border-radius: 999px;
   }
+  .badge.vinted { background: var(--accent-soft); color: var(--accent); }
+  .vinted-box {
+    max-width: 620px; margin: 22px auto 0; text-align: left;
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 18px 20px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+  }
+  .vinted-box::before {
+    content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--accent);
+  }
+  .vinted-box h3 { margin: 0 0 6px; font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 600; }
+  .vinted-box p { margin: 0 0 8px; font-size: 15px; }
+  .vinted-box .best { font-size: 14.5px; }
+  .vinted-box .best b { color: var(--accent); }
+  .vinted-box .except { color: var(--muted); font-size: 14px; }
+  .vinted-box .btn { margin-top: 6px; background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .price { font-size: 13px; color: var(--muted); white-space: nowrap; }
   .chev {
     width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center;
@@ -210,6 +225,7 @@
   <h1>Lista życzeń <em id="owner">Kuby</em></h1>
   <p class="intro" id="intro"></p>
   <div class="sizes" id="sizes"></div>
+  <div id="vintedBox"></div>
 </header>
 
 <nav class="toolbar" id="toolbar">
@@ -248,19 +264,35 @@ function renderWishlist() {
   $("#intro").textContent = D.intro;
   $("#sizes").innerHTML = (D.sizes || []).map(s => `<span class="size">${esc(s.label)}: <b>${esc(s.value)}</b></span>`).join("");
 
+  // Vinted box
+  const V = D.vintedBox;
+  if (V) $("#vintedBox").innerHTML = `<div class="vinted-box">
+    <h3>${V.title}</h3><p>${V.text}</p>
+    ${V.best ? `<p class="best"><b>Szczególnie:</b> ${V.best}.</p>` : ""}
+    ${V.except ? `<p class="except">${V.except}</p>` : ""}
+    <button class="btn" id="vintedBtn">♻️ Pokaż rzeczy, których warto szukać na Vinted</button>
+  </div>`;
+  const vintedLink = q => "https://www.vinted.pl/catalog?search_text=" + encodeURIComponent(q);
+
   // Chips
   const cats = D.CATEGORIES.filter(c => D.ITEMS.some(i => i.cat === c.id));
+  const hasVinted = D.ITEMS.some(i => i.vinted);
   $("#chips").innerHTML =
     `<button class="chip" data-cat="all" aria-pressed="true">Wszystko</button>` +
+    (hasVinted ? `<button class="chip" data-cat="vinted" aria-pressed="false">♻️ Z Vinted</button>` : "") +
     cats.map(c => `<button class="chip" data-cat="${c.id}" aria-pressed="false">${c.emoji} ${esc(c.name)}</button>`).join("");
 
   // Cards
-  const card = it => `
+  const card = it => {
+    const links = [...(it.links || [])];
+    if (it.vinted && !links.some(l => l.url === vintedLink(it.vinted)))
+      links.unshift({ label: `Vinted — szukaj „${it.vinted}”`, url: vintedLink(it.vinted), note: "z drugiej ręki — taniej i unikalnie" });
+    return `
     <article class="card" id="${it.id}">
       <button class="card-head" aria-expanded="false" aria-controls="b-${it.id}">
         <span class="emoji" aria-hidden="true">${it.emoji || "🎁"}</span>
         <span class="head-text">
-          <span class="title">${esc(it.title)}${it.favorite ? ' <span class="badge">★ zawsze trafiony</span>' : ""}</span>
+          <span class="title">${esc(it.title)}${it.favorite ? ' <span class="badge">★ zawsze trafiony</span>' : ""}${it.vinted ? ' <span class="badge vinted">♻ Vinted</span>' : ""}</span>
           <span class="teaser">${esc(it.teaser || "")}</span>
         </span>
         ${it.price ? `<span class="price">${esc(it.price)}</span>` : ""}
@@ -272,7 +304,7 @@ function renderWishlist() {
         ${it.why ? `<div class="block"><h4>Dlaczego</h4><p class="why">„${it.why}”</p></div>` : ""}
         ${it.what ? `<div class="block"><h4>Co to jest</h4><p>${it.what}</p></div>` : ""}
         ${it.tips?.length ? `<div class="block"><h4>Na co zwrócić uwagę</h4><ul class="tips">${it.tips.map(t => `<li>${t}</li>`).join("")}</ul></div>` : ""}
-        ${it.links?.length ? `<div class="block"><h4>Gdzie kupić — przykłady</h4><div class="links">${it.links.map(l => `
+        ${links.length ? `<div class="block"><h4>Gdzie kupić — przykłady</h4><div class="links">${links.map(l => `
           <a class="link" href="${esc(l.url)}" target="_blank" rel="noopener">
             <span><span class="link-label">${esc(l.label)}</span>${l.note ? `<span class="link-note">${esc(l.note)}</span>` : ""}</span>
             <span class="link-arrow">↗</span>
@@ -280,6 +312,7 @@ function renderWishlist() {
         <button class="share" data-share="${it.id}">🔗 Skopiuj link do tego prezentu</button>
       </div></div></div>
     </article>`;
+  };
 
   $("#main").innerHTML = cats.map(c => {
     const items = D.ITEMS.filter(i => i.cat === c.id);
@@ -319,10 +352,18 @@ function renderWishlist() {
     if (open) history.replaceState(null, "", "#" + el.id);
   });
 
+  const VINTED = new Set(D.ITEMS.filter(i => i.vinted).map(i => i.id));
   function filter(cat) {
     document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.cat === cat));
-    document.querySelectorAll("section.cat").forEach(s => s.hidden = cat !== "all" && s.dataset.cat !== cat);
+    const vin = cat === "vinted";
+    document.querySelectorAll(".card").forEach(c => c.hidden = vin && !VINTED.has(c.id));
+    document.querySelectorAll("section.cat").forEach(s => s.hidden =
+      vin ? !s.querySelector(".card:not([hidden])") : (cat !== "all" && s.dataset.cat !== cat));
   }
+  $("#vintedBtn")?.addEventListener("click", () => {
+    filter("vinted");
+    $("#toolbar").scrollIntoView({ behavior: "smooth" });
+  });
   $("#chips").addEventListener("click", e => {
     const b = e.target.closest(".chip");
     if (!b) return;

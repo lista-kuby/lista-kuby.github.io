@@ -14,6 +14,7 @@
 //    what      – co to w ogóle jest (dla osób, które nie wiedzą)
 //    tips      – lista wskazówek: rozmiar, kolor, na co uważać
 //    links     – lista { label, url, note? } – przykładowe produkty
+//    vinted    – fraza do wyszukania na Vinted (opcjonalne) → odznaka „♻ Vinted” + link do wyszukiwania
 // ============================================================
 
 window.WISHLIST = {
@@ -21,6 +22,14 @@ window.WISHLIST = {
   ownerGen: "Kuby", // dopełniacz: „Lista życzeń Kuby”
   intro:
     "Nie musisz kupować niczego konkretnego — to raczej mapa pomysłów. Kliknij w kafelek, a dowiesz się, co to jest, dlaczego mi się przyda i gdzie to kupić. Linki to tylko przykłady, wszystko „w tym duchu” będzie super. Najbardziej cieszą mnie rzeczy użytkowe — ubrania, dodatki i wszystko do yerby — bo od razu idą w ruch.",
+
+  vintedBox: {
+    title: "♻️ Vinted? Jak najbardziej!",
+    text:
+      "Ubrania i dodatki z drugiej ręki to świetny prezent — są unikalne i dużo tańsze. Wełniany krawat, który w sklepie kosztuje 130–200 zł, na Vinted da się znaleźć nawet za ok. 50 zł. Przy krawatach i szalikach rozmiar w ogóle nie ma znaczenia, a przy swetrach krój nie jest tak krytyczny jak przy spodniach czy koszuli. Wełna jest naturalnie odporna na bakterie i zapachy, więc z drugiej ręki to żaden problem.",
+    best: "swetry, kardigany, golfy, kamizelki dzianinowe, krawaty, szaliki, kaszkiety, spinki vintage",
+    except: "Wyjątek: skarpety — te tylko nowe 🙂",
+  },
 
   sizes: [
     { label: "Buty", value: "42" },
@@ -37,6 +46,44 @@ window.WISHLIST = {
 
   ITEMS: [
     // ---------------- SZAFA I DODATKI ----------------
+    {
+      id: "swetry",
+      cat: "szafa",
+      vinted: "sweter wełniany męski",
+      emoji: "🧶",
+      title: "Swetry, kardigany, golfy",
+      teaser: "Ze swetrem ciężko nie trafić — daje mnóstwo możliwości.",
+      favorite: true,
+      why:
+        "Sweter to taka rzecz, z którą ciężko nie trafić. Daje naprawdę dużo możliwości, łatwo go łączyć z resztą szafy, a krój nie ma tu aż takiego znaczenia jak przy spodniach czy koszuli. Na Vinted jest ich mnóstwo.",
+      what:
+        "Klasyczne dzianiny z naturalnej wełny: sweter z okrągłym dekoltem albo w serek, rozpinany kardigan, golf. Do koszuli, pod marynarkę albo po prostu na co dzień.",
+      tips: [
+        "Skład: <b>wełna</b> (merino, lambswool, shetland), kaszmir albo ich mieszanki. Unikaj akrylu.",
+      ],
+      links: [
+        { label: "Vinted — kardigan wełniany", url: "https://www.vinted.pl/catalog?search_text=kardigan%20we%C5%82niany%20m%C4%99ski" },
+        { label: "Vinted — golf wełniany", url: "https://www.vinted.pl/catalog?search_text=golf%20we%C5%82niany%20m%C4%99ski" },
+      ],
+    },
+    {
+      id: "kamizelka",
+      cat: "szafa",
+      vinted: "kamizelka dzianinowa męska",
+      emoji: "🧥",
+      title: "Kamizelka dzianinowa",
+      teaser: "Sweter bez rękawów — coś świetnego.",
+      why: "Kamizelka dzianinowa to coś świetnego. Inne kamizelki też bardzo chętnie.",
+      what:
+        "Dziergana kamizelka (sweter bez rękawów, ang. <i>sweater vest</i>) zakładana na koszulę. Dodaje warstwę i ciepła, a wygląda klasycznie.",
+      tips: [
+        "Najlepiej wełniana.",
+        "Inne kamizelki też są mile widziane — np. tweedowe.",
+      ],
+      links: [
+        { label: "Vinted — kamizelka tweedowa", url: "https://www.vinted.pl/catalog?search_text=kamizelka%20tweedowa%20m%C4%99ska" },
+      ],
+    },
     {
       id: "prawidla",
       cat: "szafa",
@@ -63,19 +110,21 @@ window.WISHLIST = {
     },
     {
       id: "krawat",
+      vinted: "krawat wełniany",
       cat: "szafa",
       emoji: "👔",
       title: "Krawat wełniany",
-      teaser: "Krawat jest super — a brakuje mi tych mniej formalnych, na co dzień.",
-      price: "ok. 130–200 zł",
+      teaser: "Krawat jest super — a brakuje mi wełnianych, dzianinowych, mniej formalnych.",
+      price: "ok. 130–200 zł · Vinted od ~50 zł",
       why:
-        "Krawaty jedwabne, takie „garniturowe”, już mam. Brakuje mi krawatów wełnianych — dziennych, mniej formalnych, do marynarki, swetra czy koszuli flanelowej.",
+        "Krawaty jedwabne, takie „garniturowe”, już mam. Brakuje mi krawatów wełnianych, dzianinowych — mniej formalnych, do marynarki, swetra czy koszuli flanelowej. Do krawata zawsze znajdzie się jakieś dopasowanie.",
       what:
         "Krawat z wełny (albo z dzianiny — tzw. knit tie, z płaskim końcem) wygląda swobodniej i cieplej niż jedwabny. Ma matową fakturę, świetnie pasuje do tweedu, flaneli i jesienno-zimowych zestawów.",
       tips: [
         "Szukaj w składzie: <b>wełna, kaszmir, tweed</b> albo dzianina (knit).",
         "Ciepłe, ziemiste kolory sprawdzają się najlepiej: butelkowa zieleń, brąz, bordo, granat.",
         "Raczej jednolity albo z subtelnym wzorem niż krzykliwy.",
+        "Śmiało z Vinted — rozmiar nie gra roli, a ceny są dużo niższe.",
       ],
       links: [
         { label: "Republic of Ties — krawat knit bordowy (100% wełna)", url: "https://republicofties.com/pl/p/Krawat-knit-jednolity-bordowy-2/170", note: "ok. 139 zł" },
@@ -84,6 +133,7 @@ window.WISHLIST = {
     },
     {
       id: "szalik",
+      vinted: "szalik wełniany",
       cat: "szafa",
       emoji: "🧣",
       title: "Szalik wełniany",
@@ -123,6 +173,7 @@ window.WISHLIST = {
         "<b>Nie grube</b> — takie normalne, do butów, nie trekkingowe ani „do spania”.",
         "Rozmiar: <b>41–43</b>.",
         "Skład: jak najwięcej wełny (merino), trochę poliamidu/elastanu jest OK.",
+        "Te akurat <b>nowe</b>, nie z Vinted 🙂",
       ],
       links: [
         { label: "Steven — bezuciskowe z wełny merino", url: "https://steven.pl/pl/mezczyzna-skarpety-jednokolorowe/7946-14226-meskie-skarpety-bezuciskowe-z-welny-merino.html", note: "ok. 34 zł · jest brązowy" },
@@ -144,6 +195,56 @@ window.WISHLIST = {
       links: [
         { label: "EM Men's Accessories — opaski na rękaw i szelki", url: "https://www.akcesoriameskie.pl/pl/c/Szelki/68", note: "cała kategoria — wybierz opaskę w dowolnym kolorze" },
         { label: "Przykład — opaska granatowa w bordowo-białe paski", url: "https://www.akcesoriameskie.pl/pl/p/Opaska-na-rekaw-granatowa-w-bordowo-biale-paski-EM/22367", note: "niekoniecznie ten kolor" },
+      ],
+    },
+
+    {
+      id: "szelki",
+      vinted: "szelki na guziki",
+      cat: "szafa",
+      emoji: "🎗️",
+      title: "Szelki na guziki",
+      teaser: "Klasyczne szelki — tylko na guziki, nie na żabki!",
+      why: "Zapomniałem o nich na początku, a bardzo bym chciał. Ale ważne: tylko na guziki — wszystko, tylko nie na żabki.",
+      what:
+        "Szelki trzymają spodnie zamiast paska. Klasyczne szelki przypina się do guzików przyszytych od wewnątrz w pasie spodni (na końcach mają skórzane pętelki). „Żabki” to metalowe klipsy zaciskane na spodniach — tych nie chcę.",
+      tips: [
+        "<b>Koniecznie na guziki</b> (skórzane pętelki na końcach), <b>NIE na klipsy / żabki</b>.",
+        "W sklepie poniżej są i szelki, i opaski na rękaw — sprawdź zakończenia w opisie.",
+      ],
+      links: [
+        { label: "EM Men's Accessories — szelki", url: "https://www.akcesoriameskie.pl/pl/c/Szelki/68" },
+        { label: "Vinted — szelki na guziki", url: "https://www.vinted.pl/catalog?search_text=szelki%20na%20guziki" },
+      ],
+    },
+    {
+      id: "spinki",
+      cat: "szafa",
+      vinted: "spinki do mankietów vintage",
+      emoji: "💎",
+      title: "Spinki do koszuli vintage",
+      teaser: "Stare spinki do mankietów mają swój urok.",
+      why: "Spinki do koszuli — najlepiej vintage.",
+      what:
+        "Spinki do mankietów zakłada się zamiast guzików w koszulach z mankietem na spinki. Starsze egzemplarze często są ciekawsze niż nowe, a kosztują niewiele.",
+      tips: ["Szukaj na Vinted, Allegro albo na pchlich targach."],
+      links: [],
+    },
+    {
+      id: "kaszkiet",
+      cat: "szafa",
+      vinted: "kaszkiet wełniany",
+      emoji: "🧢",
+      title: "Kaszkiet wełniany",
+      teaser: "Klasyczna płaska czapka z daszkiem — z wełny albo tweedu.",
+      why: "Wełniany kaszkiet — świetna rzecz, też do znalezienia na Vinted.",
+      what:
+        "Kaszkiet (ang. <i>flat cap</i> albo <i>newsboy</i>) to płaska czapka z małym daszkiem. Najładniejsze są z tweedu albo innej grubej wełny.",
+      tips: ["Skład: <b>wełna / tweed</b> (np. Harris Tweed)."],
+      links: [
+        { label: "Kaszkiet.pl — newsboy, brązowa jodełka, Harris Tweed", url: "https://sklep.kaszkiet.pl/newsboy-96/newsboy-w-brazowa-jodelke-br-100-harris-tweed-522", note: "ok. 189 zł" },
+        { label: "Reserved — wełniany kaszkiet", url: "https://www.reserved.com/pl/pl/welniany-kaszkiet-105fe-90m", note: "ok. 100 zł" },
+        { label: "Gutteridge — kaszkiet wełna z kaszmirem, krata", url: "https://www.gutteridge.com/en_PL/checked-wool-cashmere-flat-cap-by-lanificio-di-pray/CL0159UOGX16.html", note: "ok. 49 €" },
       ],
     },
 
