@@ -454,17 +454,18 @@ window.WISHLIST = {
     {
       id: "ksiazki",
       cat: "ksiazki",
+      goodreads: { user: "150720742.Kuba", shelf: "wishlist" }, // lista ładowana na żywo z Goodreads
       emoji: "📖",
       title: "Książki z mojej listy",
       teaser: "Mam bardzo dużo książek, a bardzo mało czasu 😅 — ale kilka chętnie bym miał.",
       why: "Z książkami jest u mnie trochę problem: mam ich bardzo dużo, a czasu bardzo mało 😅 Więc nowa książka pewnie dłużej poczeka na półce na swoją kolej. Ale są takie, które chciałbym mieć — i są na liście poniżej. Używane są w zupełności OK, wolę więcej za mniej :)",
-      what: "Prowadzę listę „chcę przeczytać” na Goodreads — wystarczy wybrać coś z niej.",
+      what: "Prowadzę listę na Goodreads — poniżej widać ją na bieżąco. Przy każdej książce są linki do szukania używanego egzemplarza.",
       tips: [
         "Używane z antykwariatu czy Vinted / OLX / Allegro — jak najbardziej.",
-        "Lista na Goodreads jest na bieżąco aktualizowana.",
+        "Lista poniżej aktualizuje się sama — to, co dodam na Goodreads, od razu pojawia się tutaj.",
       ],
       links: [
-        { label: "Moja lista na Goodreads", url: "https://www.goodreads.com/review/list/150720742-kuba?shelf=wishlist" },
+        { label: "Moja lista na Goodreads", note: "dla osób z kontem na Goodreads", url: "https://www.goodreads.com/review/list/150720742-kuba?shelf=wishlist" },
       ],
     },
 

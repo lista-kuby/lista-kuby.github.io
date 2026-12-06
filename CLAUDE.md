@@ -25,6 +25,7 @@ Link wysyłany rodzinie/znajomym. Komunikacja z użytkownikiem i treść strony:
 
 ## Podgląd i publikacja
 - Podgląd: otwórz `index.html` w przeglądarce (działa z dysku, bez serwera).
+- Książki: lista ładowana NA ŻYWO w przeglądarce z widżetu Goodreads (`review/custom_widget/150720742.Kuba?shelf=wishlist`) — nic nie trzeba synchronizować. Goodreads blokuje headless (403), więc testuj na lokalnej kopii z zapisaną odpowiedzią widżetu.
 - Publikacja: `git add -A && git commit -m "..." && git push` — GitHub Pages odświeża stronę w ~1 min.
 - Repo: https://github.com/lista-kuby/lista-kuby.github.io (organizacja lista-kuby, celowo nie na profilu m-Jakub) · Strona: https://lista-kuby.github.io/
 - Commity podpisuj jako `Lista życzeń <lista-zyczen@localhost>` (ustawione w lokalnym git config) — żeby nie trafiały do aktywności na profilu Kuby.
