@@ -390,6 +390,25 @@ window.WISHLIST = {
 
     // ---------------- DOM I BIURKO ----------------
     {
+      id: "podkladka",
+      cat: "dom",
+      emoji: "🖱️",
+      title: "Duża podkładka na biurko",
+      teaser: "Pod myszkę i klawiaturę — im większa, tym lepsza :)",
+      favorite: true,
+      why:
+        "Podkładka na biurko to zawsze super prezent — i to jak największa. Jedną mam na oku od jakiegoś czasu (link poniżej), ale jeśli ktoś wybierze inny wzór i stwierdzi, że pasuje do mnie, to prezent jest tym lepszy — bo się go nie spodziewałem!",
+      what:
+        "Duża mata z materiału, która przykrywa sporą część biurka: mieści się na niej i myszka, i klawiatura. Biurko wygląda porządniej, a ręce leżą na miękkim zamiast na zimnym blacie.",
+      tips: [
+        "<b>Jak największa</b> — rozmiary typu XXL / „dywan” / ok. 90×40 cm i więcej.",
+        "Wzór dowolny — śmiało wybierz coś, co Twoim zdaniem do mnie pasuje.",
+      ],
+      links: [
+        { label: "Krux — Space Max Carpet (ta, którą mam na oku)", url: "https://krux.tech/product/space-max-carpet-dywan/" },
+      ],
+    },
+    {
       id: "swiece",
       cat: "dom",
       emoji: "🕯️",
