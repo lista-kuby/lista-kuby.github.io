@@ -54,17 +54,24 @@ window.WISHLIST = {
       vinted: "sweter wełniany męski",
       emoji: "🧶",
       title: "Swetry, kardigany, golfy",
-      teaser: "Ze swetrem ciężko nie trafić — daje mnóstwo możliwości.",
+      teaser: "Ze swetrem ciężko nie trafić. Najbardziej: troyer i biały golf.",
       favorite: true,
       why:
-        "Sweter to taka rzecz, z którą ciężko nie trafić. Daje naprawdę dużo możliwości, łatwo go łączyć z resztą szafy, a krój nie ma tu aż takiego znaczenia jak przy spodniach czy koszuli. Na Vinted jest ich mnóstwo.",
+        "Sweter to taka rzecz, z którą ciężko nie trafić. Daje naprawdę dużo możliwości, łatwo go łączyć z resztą szafy, a krój nie ma tu aż takiego znaczenia jak przy spodniach czy koszuli. Najbardziej chyba troyer — takiego jeszcze w ogóle nie mam. Bardzo przydałby mi się też biały golf, którego też nie mam. Ale niekoniecznie — każdy fajny sweter z wełny czy merino to już w ogóle super. Na Vinted jest ich mnóstwo.",
       what:
         "Klasyczne dzianiny z naturalnej wełny: sweter z okrągłym dekoltem albo w serek, rozpinany kardigan, golf. Do koszuli, pod marynarkę albo po prostu na co dzień.",
       tips: [
         "Rozmiar: zazwyczaj <b>M</b>, ale S i L też często pasują — mam swetry od S do L, więc nie trzeba się tego ściśle trzymać.",
         "Skład: <b>wełna</b> (merino, lambswool, shetland), kaszmir albo ich mieszanki. Unikaj akrylu.",
+        "<b>Troyer</b> = sweter ze stójką i krótkim zamkiem pod szyją. Takiego jeszcze nie mam!",
+        "<b>Biały (kremowy) golf</b> — też nie mam, bardzo by się przydał.",
       ],
       links: [
+        { label: "Vinted — troyer wełniany", url: "https://www.vinted.pl/catalog?search_text=troyer%20we%C5%82niany%20m%C4%99ski" },
+        { label: "Vinted — biały golf wełniany", url: "https://www.vinted.pl/catalog?search_text=golf%20we%C5%82niany%20bia%C5%82y%20m%C4%99ski" },
+        { label: "Reserved — troyer z wełny merino", url: "https://www.reserved.com/pl/pl/sweter-z-welny-merino-865ks-88x", note: "ok. 240 zł" },
+        { label: "Miler Menswear — bordowy troyer z merino", url: "https://milermenswear.com/produkt/bordowy-sweter-meski-typu-troyer-z-welny-merino", note: "ok. 499 zł" },
+        { label: "Hawes & Curtis — kremowy golf z wełny jagnięcej", url: "https://www.hawesandcurtis.co.uk/cream-roll-neck-jumper-jwpwj023-h68", note: "ok. 410 zł" },
         { label: "Vinted — kardigan wełniany", url: "https://www.vinted.pl/catalog?search_text=kardigan%20we%C5%82niany%20m%C4%99ski" },
         { label: "Vinted — golf wełniany", url: "https://www.vinted.pl/catalog?search_text=golf%20we%C5%82niany%20m%C4%99ski" },
       ],
@@ -252,6 +259,102 @@ window.WISHLIST = {
       ],
     },
 
+    {
+      id: "termo",
+      cat: "szafa",
+      emoji: "🌡️",
+      title: "Bielizna termiczna z wełny merino",
+      teaser: "Zestaw: koszulka z długim rękawem + kalesony.",
+      why: "Bielizna termiczna z wełny merino — najlepiej cały zestaw.",
+      what:
+        "Cienka, dopasowana warstwa zakładana pod ubranie w zimne dni. Merino grzeje, odprowadza wilgoć i nie przechodzi zapachem, więc można ją nosić cały dzień.",
+      tips: [
+        "<b>Zestaw</b>: góra z długim rękawem + kalesony / legginsy.",
+        "Skład: <b>100% wełna merino</b> (albo prawie — z odrobiną elastanu).",
+        "Rozmiar: <b>M</b>.",
+        "Ta rzecz akurat nowa, nie z Vinted 🙂",
+      ],
+      links: [
+        { label: "Sportano — komplet Woolcano, 100% merino", url: "https://sportano.pl/p/489068/komplet-bielizny-termoaktywnej-meskiej-woolcano-merino-100-set0540-granatowy", note: "ok. 280 zł za komplet" },
+        { label: "Woolona — koszulka termoaktywna z merino", url: "https://www.woolona.pl/products/meska-bielizna-termoaktywna-z-welny-merino", note: "ok. 160 zł" },
+        { label: "Woolona — kalesony 100% merino", url: "https://www.woolona.pl/products/kalesony-meskie-100-z-welny-merino", note: "ok. 160 zł" },
+        { label: "Icebreaker 200 Oasis — top z długim rękawem", url: "https://eu.icebreaker.com/pl-pl/products/top-termiczny-z-we_ny-merino-200-oasis-z-d_ugim-r_kawem-i-okr_g_ym-dekoltem-ib104365013" },
+        { label: "Icebreaker 200 Oasis — legginsy", url: "https://eu.icebreaker.com/pl-pl/products/leginsy-termiczne-200-oasis-z-we_ny-merino-ib104369401" },
+      ],
+    },
+    {
+      id: "rekawiczki",
+      cat: "szafa",
+      emoji: "🧤",
+      title: "Brązowe rękawiczki skórzane",
+      teaser: "Z gładkiej skóry licowej, w brązie.",
+      why: "Brązowe skórzane rękawiczki z gładkiej skóry licowej — takich mi brakuje.",
+      what:
+        "Klasyczne rękawiczki ze skóry licowej (gładkiej, nie zamszowej), najlepiej z ciepłą podszewką. Pasują do płaszcza i do kurtki.",
+      tips: [
+        "Kolor: <b>brązowy</b>. Skóra: <b>licowa</b> (gładka).",
+        "Rozmiar: <b>M</b>.",
+        "Wzór w stylu tych dwóch poniżej.",
+      ],
+      links: [
+        { label: "James Hawk — Classic Gloves, brązowe, M", url: "https://jameshawk.pl/rekawiczki-skorzane-meskie/classic-gloves/?attribute_pa_rozmiar=m&attribute_pa_wersja-kolorystyczna=brazowy" },
+        { label: "Vistula — brązowe rękawiczki", url: "https://vistula.pl/brazowe-rekawiczki-vistula-69040-1", note: "taki wzór" },
+      ],
+    },
+    {
+      id: "pasek",
+      cat: "szafa",
+      vinted: "pasek zamszowy beżowy",
+      emoji: "🪢",
+      title: "Pasek z beżowego zamszu",
+      teaser: "Takiego paska mi brakuje.",
+      why: "Zamszowy pasek, z beżowego zamszu — takiego paska mi brakuje.",
+      what:
+        "Pasek ze skóry zamszowej (matowej, „welurowej”) w jasnym, beżowym kolorze. Swobodniejszy niż gładki skórzany — świetny do chinosów, sztruksów i jeansów.",
+      tips: ["Kolor: <b>beżowy</b> (piaskowy / jasny brąz), zamsz."],
+      links: [
+        { label: "Medicine — pasek zamszowy", url: "https://wearmedicine.com/p/pasek-meski-zamszowy-brazowy-rw26-pam701-1058288", note: "ten jest brązowy — sprawdź, czy jest wersja beżowa" },
+        { label: "Mango — pasek zamszowy, 100% skóra", url: "https://shop.mango.com/pl/pl/p/mezczyzna/paski-i-szelki/paski/pasek-zamszowy-100-skora-bydleca/37067903/32/00" },
+        { label: "Ralph Lauren — zamszowy pasek", url: "https://www.ralphlauren.pl/pl/zamszowy-pasek-wizytowy-3616854046407.html" },
+      ],
+    },
+    {
+      id: "poszetki",
+      cat: "szafa",
+      vinted: "poszetka",
+      emoji: "🟥",
+      title: "Poszetki",
+      teaser: "Mała chusteczka do kieszonki marynarki — na Vinted jest ich mnóstwo.",
+      why: "Poszetki są super — i na Vinted na pewno da się ich mnóstwo znaleźć.",
+      what:
+        "Poszetka to kawałek materiału (jedwab, len, wełna) wkładany do górnej kieszonki marynarki. Mały dodatek, który ożywia cały strój.",
+      tips: [
+        "Jedwab, len albo wełna — wzór dowolny.",
+        "Nie musi pasować kolorem do krawata — lepiej, żeby się z nim uzupełniała, a nie była identyczna.",
+      ],
+      links: [
+        { label: "Vistula — granatowa, jedwab", url: "https://vistula.pl/granatowa-poszetka-vistula-55752-1", note: "ok. 60 zł" },
+        { label: "Wólczanka — zielona, jedwab", url: "https://wolczanka.pl/zielona-poszetka-wolczanka-67572-1", note: "ok. 100 zł" },
+        { label: "EM Men's Accessories — lniana biała z czerwoną obwódką", url: "https://www.akcesoriameskie.pl/pl/p/Poszetka-lniana-biala-obszyta-recznie-z-jasno-czerwona-obwodka-EM-8/14486", note: "ok. 40 zł" },
+        { label: "John Henric — terakota, paisley", url: "https://johnhenric.com/pl/terracotta-pocket-square-silk-paisley-a03619" },
+      ],
+    },
+    {
+      id: "saszetka",
+      cat: "szafa",
+      vinted: "kopertówka skórzana męska",
+      emoji: "👝",
+      title: "Skórzana saszetka / kopertówka",
+      teaser: "Coś w tym stylu — nowa jest droga, ale z Vinted byłoby super.",
+      why: "Skórzana saszetka byłaby super. Chodzi o coś takiego jak w linku poniżej — to jest drogie, ale gdyby na Vinted znaleźć coś w tym stylu, to też super.",
+      what:
+        "Płaska skórzana torebka-koperta (ang. <i>clutch</i>, <i>pouch</i>) na drobiazgi: telefon, dokumenty, ładowarkę. Nosi się ją w ręce albo w większej torbie.",
+      tips: ["Skóra naturalna, brąz albo koniak. Używana, z patyną — jak najbardziej."],
+      links: [
+        { label: "Time Resistance — skórzana kopertówka Ulysses (wzór)", url: "https://timeresistance.pl/products/skorzana-kopertowka-ulysses?variant=45455050735791", note: "drogo — to tylko przykład stylu" },
+      ],
+    },
+
     // ---------------- YERBA MATE ----------------
     {
       id: "matero-palo-santo",
@@ -392,6 +495,22 @@ window.WISHLIST = {
     },
 
     // ---------------- DOM I BIURKO ----------------
+    {
+      id: "szlafrok",
+      cat: "dom",
+      emoji: "🛁",
+      title: "Szlafrok",
+      teaser: "Porządny, ciepły szlafrok do domu.",
+      why: "Szlafrok — przydałby mi się porządny.",
+      what: "Klasyczny szlafrok z paskiem — bawełniany (frotte, wafel) albo flanelowy, do zarzucenia rano czy po prysznicu.",
+      tips: ["Rozmiar: <b>M</b>.", "Naturalny materiał: bawełna, flanela."],
+      links: [
+        { label: "Spod Igły i Nitki — bawełniany, wafel, burgundowy", url: "https://www.spodiglyinitki.pl/pl/p/Szlafrok-Bawelniany-z-Biala-Biza-Wafel-Burgundowy/35943", note: "ok. 140 zł · polska marka" },
+        { label: "Spod Igły i Nitki — frotte, beżowy w paski", url: "https://www.spodiglyinitki.pl/pl/p/Bawelniany-Szlafrok-Frotte-LINE-Bezowy-w-Paski/35931", note: "ok. 270 zł" },
+        { label: "Reserved — szlafrok z paskiem", url: "https://www.reserved.com/pl/pl/szlafrok-z-paskiem-122je-59x", note: "ok. 170 zł" },
+        { label: "Soft Cotton — flanelowy szlafrok Xavier", url: "https://www.softcotton.pl/p/meski-flanelowy-szlafrok-xavier", note: "ok. 330 zł" },
+      ],
+    },
     {
       id: "kapcie",
       cat: "dom",
