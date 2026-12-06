@@ -108,6 +108,11 @@
   }
   .cat-title .count { font: 500 13px Inter, sans-serif; color: var(--muted); }
   .list { display: grid; gap: 10px; }
+  .cat-note {
+    margin: -4px 0 14px; padding: 12px 16px; border-radius: 12px;
+    background: var(--gold-soft); color: var(--ink); font-size: 15px;
+    border-left: 3px solid var(--gold);
+  }
 
   /* ---------- CARD ---------- */
   .card {
@@ -274,6 +279,7 @@
     const items = D.ITEMS.filter(i => i.cat === c.id);
     return `<section class="cat" data-cat="${c.id}">
       <h2 class="cat-title">${c.emoji} ${esc(c.name)} <span class="count">· ${items.length}</span></h2>
+      ${c.note ? `<p class="cat-note">${c.note}</p>` : ""}
       <div class="list">${items.map(card).join("")}</div>
     </section>`;
   }).join("");

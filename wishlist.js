@@ -9,6 +9,7 @@
 //    teaser    – jedno zdanie widoczne bez rozwijania
 //    price     – orientacyjnie, np. "ok. 35 zł" (opcjonalne)
 //    favorite  – true = oznaczenie „zawsze trafiony” (opcjonalne)
+//  Kategoria może mieć pole note – krótka notka wyświetlana pod jej nazwą.
 //    why       – dlaczego tego chcę (moimi słowami)
 //    what      – co to w ogóle jest (dla osób, które nie wiedzą)
 //    tips      – lista wskazówek: rozmiar, kolor, na co uważać
@@ -19,7 +20,7 @@ window.WISHLIST = {
   owner: "Kuba",
   ownerGen: "Kuby", // dopełniacz: „Lista życzeń Kuby”
   intro:
-    "Nie musisz kupować niczego konkretnego — to raczej mapa pomysłów. Kliknij w kafelek, a dowiesz się, co to jest, dlaczego mi się przyda i gdzie to kupić. Linki to tylko przykłady, wszystko „w tym duchu” będzie super.",
+    "Nie musisz kupować niczego konkretnego — to raczej mapa pomysłów. Kliknij w kafelek, a dowiesz się, co to jest, dlaczego mi się przyda i gdzie to kupić. Linki to tylko przykłady, wszystko „w tym duchu” będzie super. Najbardziej cieszą mnie rzeczy użytkowe — ubrania, dodatki i wszystko do yerby — bo od razu idą w ruch.",
 
   sizes: [
     { label: "Buty", value: "42" },
@@ -28,7 +29,7 @@ window.WISHLIST = {
 
   CATEGORIES: [
     { id: "szafa", name: "Szafa i dodatki", emoji: "🧣" },
-    { id: "yerba", name: "Yerba mate", emoji: "🧉" },
+    { id: "yerba", name: "Yerba mate", emoji: "🧉", note: "Cokolwiek do yerby to zawsze dobry prezent — będę tego używał na co dzień. Nowa yerba do spróbowania, naczynko, bombilla, termos (fajnych termosów jeszcze nie mam) — wszystko super." },
     { id: "ksiazki", name: "Książki", emoji: "📚" },
     { id: "sport", name: "Kalistenika", emoji: "🤸" },
     { id: "dom", name: "Dom i biurko", emoji: "🕯️" },
@@ -67,7 +68,6 @@ window.WISHLIST = {
       title: "Krawat wełniany",
       teaser: "Krawat jest super — a brakuje mi tych mniej formalnych, na co dzień.",
       price: "ok. 130–200 zł",
-      favorite: true,
       why:
         "Krawaty jedwabne, takie „garniturowe”, już mam. Brakuje mi krawatów wełnianych — dziennych, mniej formalnych, do marynarki, swetra czy koszuli flanelowej.",
       what:
@@ -87,19 +87,19 @@ window.WISHLIST = {
       cat: "szafa",
       emoji: "🧣",
       title: "Szalik wełniany",
-      teaser: "Zawsze fajny — mam tylko jeden, a drugi kolor zawsze się przyda.",
+      teaser: "Zawsze fajny — mam tylko jeden (jasnoszary), więc inny kolor bardzo się przyda.",
       price: "ok. 120–250 zł",
       why:
-        "Mam w tej chwili tylko jeden szalik. Drugi, w innym kolorze, pozwoli dopasować go do innego płaszcza czy kurtki i zestawu.",
+        "Mam w tej chwili tylko jeden szalik — jasnoszary. Drugi, w innym kolorze, pozwoli dopasować go do innego płaszcza czy kurtki i zestawu.",
       what:
         "Klasyczny, ciepły szalik z naturalnej wełny — merino, wełna jagnięca albo z domieszką kaszmiru. Taki, który nie gryzie, nie elektryzuje się i wytrzyma lata.",
       tips: [
         "Skład: <b>100% wełna</b> (merino / jagnięca) albo wełna z kaszmirem. Bez akrylu i poliestru.",
+        "<b>Kolor inny niż jasnoszary</b> — np. brąz, karmel, granat, butelkowa zieleń, bordo.",
         "Gładki albo w spokojną kratę/jodełkę.",
       ],
       links: [
         { label: "Medicine — szalik z wełny merino, brązowy", url: "https://wearmedicine.com/p/szalik-meski-z-welny-merino-brazowy-rw26-sam702-1057243", note: "ok. 150 zł" },
-        { label: "My Basic — ciemnoszary, wełna merino", url: "https://mybasic.pl/p/ciemnoszary-szalik-z-welny-merino-do451s9", note: "ok. 150 zł" },
         { label: "Ander — szal Coco, merino, karmelowy", url: "https://ander.pl/products/szal-meski-coco-100-welny-merino-karmelowy" },
         { label: "AGBO — granatowy, merino", url: "https://www.agbo.com.pl/pl/products/szalik-zimowy-meski-granatowy-100-welniana-merino-brayan-12994.html", note: "ok. 142 zł" },
         { label: "Tartan i Wełna — wełna jagnięca, krata Highland Olive", url: "https://tartaniwelna.pl/products/szalik-z-welny-jagniecej-w-kratke-highland-olive", note: "ok. 199 zł" },
@@ -113,6 +113,7 @@ window.WISHLIST = {
       title: "Wełniane skarpety",
       teaser: "Nawet zwykłe skarpety mogą być świetnym prezentem — jeśli są z wełny.",
       price: "ok. 35 zł / para",
+      favorite: true,
       why:
         "Wełniane skarpety to coś świetnego — ciepłe, nie śmierdzą, dobrze się noszą do butów skórzanych. Chcę po prostu normalne, codzienne skarpety, tylko z wełny.",
       what:
@@ -153,7 +154,6 @@ window.WISHLIST = {
       emoji: "🪵",
       title: "Matero z palo santo (120 ml)",
       teaser: "Naczynie do yerby z pachnącego drewna palo santo.",
-      favorite: true,
       why: "Mam ochotę na matero z palo santo — w małej pojemności, ok. 120 ml.",
       what:
         "Matero (albo „mate”) to naczynie, w którym parzy się yerbę i z którego pije się ją przez bombillę. Palo santo („święte drewno”) to aromatyczne drewno z Ameryki Południowej — matero z niego lekko pachnie i nadaje naparowi delikatny, żywiczny posmak.",
@@ -202,7 +202,7 @@ window.WISHLIST = {
       emoji: "♨️",
       title: "Termos do yerby 1 L",
       teaser: "Termos z dzióbkiem do precyzyjnego zalewania yerby.",
-      why: "Termos 1 L do zwykłej, ciepłej yerby — żeby zabrać ją ze sobą.",
+      why: "Termos 1 L do zwykłej, ciepłej yerby — żeby zabrać ją ze sobą. Fajnego termosu jeszcze nie mam.",
       what:
         "Termos do yerby ma specjalny dzióbek, który pozwala nalewać wodę cienkim strumieniem, dokładnie w jedno miejsce w matero.",
       tips: ["Np. Rockland 1 L."],
@@ -248,9 +248,8 @@ window.WISHLIST = {
       cat: "ksiazki",
       emoji: "📖",
       title: "Książki z mojej listy",
-      teaser: "Zdecydowanie mogą być używane — więcej za mniej :)",
-      favorite: true,
-      why: "Książki to zawsze dobry prezent. Używane są w zupełności OK — wolę więcej książek za mniejsze pieniądze.",
+      teaser: "Mam bardzo dużo książek, a bardzo mało czasu 😅 — ale kilka chętnie bym miał.",
+      why: "Z książkami jest u mnie trochę problem: mam ich bardzo dużo, a czasu bardzo mało 😅 Więc nowa książka pewnie dłużej poczeka na półce na swoją kolej. Ale są takie, które chciałbym mieć — i są na liście poniżej. Używane są w zupełności OK, wolę więcej za mniej :)",
       what: "Prowadzę listę „chcę przeczytać” na Goodreads — wystarczy wybrać coś z niej.",
       tips: [
         "Używane z antykwariatu czy Vinted / OLX / Allegro — jak najbardziej.",
@@ -294,6 +293,7 @@ window.WISHLIST = {
       emoji: "🕯️",
       title: "Świece zapachowe",
       teaser: "Klimat na wieczór.",
+      favorite: true,
       why: "Świece zapachowe zawsze się przydadzą.",
       what: "Zwykłe świece zapachowe do domu.",
       tips: ["Najlepiej sojowe albo z wosku pszczelego — palą się czyściej."],
